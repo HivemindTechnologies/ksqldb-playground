@@ -35,7 +35,7 @@ kafka-python==2.0.2
 locket==1.0.0
 MarkupSafe==2.1.1
 matplotlib-inline==0.1.6
-msgpack==1.0.4
+msgpack==1.2.1
 multidict==6.0.3
 nest-asyncio==1.5.6
 numpy==1.23.5
